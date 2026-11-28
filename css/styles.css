@@ -207,12 +207,38 @@ body {
   box-shadow: 0 14px 28px rgba(41, 48, 38, 0.12);
 }
 
+.dish-photo {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #ded8c9;
+}
+
 .dish-card img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   display: block;
   object-fit: cover;
-  background: #ded8c9;
+}
+
+.price-tag {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 7px 12px;
+  color: var(--ink);
+  background: var(--gold);
+  border: 1px solid rgba(32, 35, 31, 0.12);
+  border-radius: 999px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.24);
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.dish-photo .price-tag {
+  z-index: 1;
 }
 
 .dish-name {

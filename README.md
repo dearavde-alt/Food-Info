@@ -1,12 +1,13 @@
-# Food-Info
+# Foodology
 
-Food-Info is a web-based application for exploring and learning about food. Use it to browse food information, compare common details, and quickly find the answers you need.
+Foodology is a web-based application for exploring and learning about food. Use it to browse dishes and learn about popular food from China and India.
 
 ## Features
 
 - Browse food information in a simple interface
 - Search for specific foods
 - View clear, organized details
+- See food prices in Indian rupees
 - Responsive layout for desktop and mobile devices
 
 ## Getting Started
